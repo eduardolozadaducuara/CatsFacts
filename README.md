@@ -15,6 +15,17 @@ Aplicación web que consume APIs públicas (Cat Facts y Giphy) mostrando hechos 
 - Node.js 18+
 - SQL Server
 
+## Configuración
+
+### Backend
+- Modificar cadena de conexión en y api key `appsettings.json`
+- CORS configurado para `localhost:3000`
+
+### Frontend
+- Conecta automáticamente a `localhost:5001`
+- Configuración en `src/constants/index.ts`
+
+
 ## Instrucciones de Ejecución
 
 ### 1. Base de Datos
@@ -44,15 +55,6 @@ npm start
 - `GET /api/catfacts/gif?query=...` - Búsqueda GIF
 - `GET /api/catfacts/history` - Historial
 
-## Configuración
-
-### Backend
-- Modificar cadena de conexión en y api key `appsettings.json`
-- CORS configurado para `localhost:3000`
-
-### Frontend
-- Conecta automáticamente a `localhost:5001`
-- Configuración en `src/constants/index.ts`
 
 ## Solución de Problemas
 
